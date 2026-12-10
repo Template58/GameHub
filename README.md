@@ -4,13 +4,13 @@
 
 ## ⬇️ Скачать
 
-[![Скачать установщик GameHub 1.0.9](https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=%D0%A3%D0%A1%D0%A2%D0%90%D0%9D%D0%9E%D0%92%D0%A9%D0%98%D0%9A&color=2ea043&style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Template58/GameHub/releases/download/v1.0.9/GameHub-Setup-1.0.9.exe)
+[![Скачать установщик GameHub 1.0.10](https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=%D0%A3%D0%A1%D0%A2%D0%90%D0%9D%D0%9E%D0%92%D0%A9%D0%98%D0%9A&color=2ea043&style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Template58/GameHub/releases/download/v1.0.10/GameHub-Setup-1.0.10.exe)
 
-**[Скачать GameHub-Setup-1.0.9.exe](https://github.com/Template58/GameHub/releases/download/v1.0.9/GameHub-Setup-1.0.9.exe)** · Windows 10/11 · 64-bit · 118,2 МБ
+**[Скачать GameHub-Setup-1.0.10.exe](https://github.com/Template58/GameHub/releases/download/v1.0.10/GameHub-Setup-1.0.10.exe)** · Windows 10/11 · 64-bit · 118,2 МБ
 
 Установщик не требует .NET и прав администратора.
 
-> `GameHub-1.0.9.zip` — пакет автообновления. Для установки он не нужен.
+> `GameHub-1.0.10.zip` — пакет автообновления. Для установки он не нужен.
 
 Все версии, контрольные суммы и история изменений — в разделе [Releases](https://github.com/Template58/GameHub/releases).
 
@@ -31,6 +31,8 @@
 - 🎮 **Клавиатура и геймпад**, офлайн-работа и офлайн-лицензия.
 
 ## Скриншоты
+
+![Экран запуска GameHub](docs/screenshots/app-launch.png)
 
 ![Библиотека GameHub](docs/screenshots/app-library.png)
 
