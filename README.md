@@ -1,36 +1,34 @@
 # 🎮 GameHub
 
-**Игровая библиотека для Windows**: Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store — в одном окне. Поиск и фильтры, учёт игрового времени, обложки, управление с клавиатуры и геймпада, русский и английский интерфейс.
+**Игровая библиотека для Windows** — Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store в одном окне. Поиск и фильтры, игровое время, обложки и управление с клавиатуры или геймпада.
+
+<p align="center">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.11/GameHub-Setup-1.0.11.exe">
+    <img alt="Скачать GameHub 1.0.11" src="https://img.shields.io/static/v1?label=СКАЧАТЬ&message=GAMEHUB%201.0.11&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+</p>
 
 ## ⬇️ Скачать
 
-[![Скачать установщик GameHub 1.0.10](https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=%D0%A3%D0%A1%D0%A2%D0%90%D0%9D%D0%9E%D0%92%D0%A9%D0%98%D0%9A&color=2ea043&style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Template58/GameHub/releases/download/v1.0.10/GameHub-Setup-1.0.10.exe)
+**[Скачать установщик GameHub 1.0.11](https://github.com/Template58/GameHub/releases/download/v1.0.11/GameHub-Setup-1.0.11.exe)**  
+Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной установки .NET.
 
-**[Скачать GameHub-Setup-1.0.10.exe](https://github.com/Template58/GameHub/releases/download/v1.0.10/GameHub-Setup-1.0.10.exe)** · Windows 10/11 · 64-bit · 118,2 МБ
+- [Архив с установщиком и инструкцией](https://github.com/Template58/GameHub/releases/download/v1.0.11/GameHub-Setup-1.0.11.zip)
+- [Контрольная сумма SHA-256 установщика](https://github.com/Template58/GameHub/releases/download/v1.0.11/GameHub-Setup-1.0.11.exe.sha256)
+- [Пакет встроенного автообновления](https://github.com/Template58/GameHub/releases/download/v1.0.11/GameHub-1.0.11.zip) — не предназначен для ручной установки.
+- [История изменений и все версии](https://github.com/Template58/GameHub/releases)
 
-Установщик не требует .NET и прав администратора.
-
-> `GameHub-1.0.10.zip` — пакет автообновления. Для установки он не нужен.
-
-Все версии, контрольные суммы и история изменений — в разделе [Releases](https://github.com/Template58/GameHub/releases).
-
-## Контакты
-
-**MAX и Telegram:** [+7 951 849 01 20](https://t.me/+79518490120)
-
-- Покупка лицензии.
-- Сообщения об ошибках и предложения.
-
-## Возможности
+## ✨ Возможности
 
 - 🔎 **Поиск, фильтры и сортировка** по названию, источнику, недавним запускам и времени в игре.
-- ⏱️ **Игровое время**: длительность сессий, число запусков и дата последнего запуска.
-- 🕹️ **Автопоиск игр** Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store.
-- 🖼️ **Обложки** с аккуратными плейсхолдерами, ручной сменой и фоновой догрузкой.
-- 🌍 **RU / EN** — выбор языка при первом запуске и переключение без перезапуска.
-- 🎮 **Клавиатура и геймпад**, офлайн-работа и офлайн-лицензия.
+- ⏱️ **Игровая статистика**: длительность сессий, число запусков и дата последнего запуска.
+- 🕹️ **Автоматическое обнаружение игр** Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store.
+- 🖼️ **Обложки игр** с плейсхолдерами, ручной сменой и фоновой загрузкой.
+- 🌍 **Русский и английский интерфейс** с переключением без перезапуска.
+- 🎮 **Управление с клавиатуры и геймпада**.
+- 📚 **Локальная библиотека** и работа без постоянного подключения к интернету.
 
-## Скриншоты
+## 🖼️ Скриншоты
 
 ![Экран запуска GameHub](docs/screenshots/app-launch.png)
 
@@ -40,7 +38,21 @@
 | :---: | :---: |
 | ![Поиск и фильтры](docs/screenshots/app-search.png) | ![English UI](docs/screenshots/app-english.png) |
 
-## Требования
+## 🧩 Требования
 
-- Windows 10 или Windows 11, 64-bit
-- Интернет — для скачивания установщика и загрузки обложек; библиотека работает офлайн
+- Windows 10 или Windows 11, 64-bit.
+- Интернет нужен для скачивания установщика и загрузки обложек; библиотека доступна офлайн.
+
+## 📋 Обновление 1.0.11
+
+- Исправлено сохранение игр Xbox / Microsoft Store, запускаемых через URI/AUMID.
+- Добавлено восстановление библиотеки из резервной копии при повреждении основного файла.
+- Исправлен адрес манифеста встроенного автообновления.
+- Логика автоматического закрытия фоновых процессов и система лицензирования не изменялись.
+
+## Контакты
+
+**MAX и Telegram:** [+7 951 849 01 20](https://t.me/+79518490120)
+
+- Покупка лицензии.
+- Сообщения об ошибках и предложения.
