@@ -18,7 +18,6 @@
 <p align="center">
   <a href="https://github.com/Template58/GameHub/releases/latest"><img alt="Последняя версия" src="https://img.shields.io/github/v/release/Template58/GameHub?style=for-the-badge&label=release&color=2ea043"></a>
   <a href="https://github.com/Template58/GameHub/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/Template58/GameHub/total?style=for-the-badge&label=downloads&color=2ea043"></a>
-  <a href="https://github.com/Template58/GameHub/stargazers"><img alt="Звёзды GitHub" src="https://img.shields.io/github/stars/Template58/GameHub?style=for-the-badge&label=stars&color=2ea043"></a>
   <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white">
   <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
 </p>
@@ -34,10 +33,10 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 
 | Файл | Назначение |
 | --- | --- |
-| [GameHub-Setup-1.0.13.exe](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe) | Установщик для Windows 10/11 x64 |
-| [GameHub-Setup-1.0.13.exe.sha256](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe.sha256) | Контрольная сумма установщика |
-| [GameHub-Setup-1.0.13.zip](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.zip) | Архив с установщиком и инструкцией |
-| [GameHub-1.0.13.zip](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-1.0.13.zip) | Пакет встроенного автообновления — не для ручной установки |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe) | `GameHub-Setup-1.0.13.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe.sha256) | `GameHub-Setup-1.0.13.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.zip) | `GameHub-Setup-1.0.13.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-1.0.13.zip) | `GameHub-1.0.13.zip` — только для автообновления |
 
 - [История изменений и все версии](https://github.com/Template58/GameHub/releases)
 - [CHANGELOG.md](CHANGELOG.md)
