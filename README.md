@@ -18,8 +18,7 @@
 <p align="center">
   <a href="https://github.com/Template58/GameHub/releases/latest"><img alt="Последняя версия" src="https://img.shields.io/github/v/release/Template58/GameHub?style=for-the-badge&label=release&color=2ea043"></a>
   <a href="https://github.com/Template58/GameHub/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/Template58/GameHub/total?style=for-the-badge&label=downloads&color=2ea043"></a>
-  <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+  <img alt="Windows 10/11 x64 · .NET 10" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64%20%C2%B7%20.NET%2010-0078D6?style=for-the-badge&logo=windows&logoColor=white">
 </p>
 
 ---
