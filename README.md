@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe">
-    <img alt="Скачать GameHub 1.0.13" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.13&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe">
+    <img alt="Скачать GameHub 1.0.14" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.14&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
   </a>
 </p>
 
@@ -27,15 +27,15 @@
 
 ## ⬇️ Скачать
 
-**[Скачать установщик GameHub 1.0.13](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe)**  
+**[Скачать установщик GameHub 1.0.14](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe)**  
 Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной установки .NET.
 
 | Файл | Назначение |
 | --- | --- |
-| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe) | `GameHub-Setup-1.0.13.exe` — Windows 10/11 x64 |
-| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.exe.sha256) | `GameHub-Setup-1.0.13.exe.sha256` — контрольная сумма |
-| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-Setup-1.0.13.zip) | `GameHub-Setup-1.0.13.zip` — установщик и инструкция |
-| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.13/GameHub-1.0.13.zip) | `GameHub-1.0.13.zip` — только для автообновления |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe) | `GameHub-Setup-1.0.14.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe.sha256) | `GameHub-Setup-1.0.14.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.zip) | `GameHub-Setup-1.0.14.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-1.0.14.zip) | `GameHub-1.0.14.zip` — только для автообновления |
 
 - [История изменений и все версии](https://github.com/Template58/GameHub/releases)
 - [CHANGELOG.md](CHANGELOG.md)
@@ -76,14 +76,14 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 
 ## 🚀 Установка
 
-1. Скачайте **`GameHub-Setup-1.0.13.exe`**.
+1. Скачайте **`GameHub-Setup-1.0.14.exe`**.
 2. Запустите файл и следуйте шагам мастера установки.
 3. После установки запустите GameHub с рабочего стола или из меню «Пуск».
 
 ![Установщик GameHub](docs/screenshots/installer-welcome.png)
 
 > Права администратора не нужны. Установщик self-contained: отдельно ставить .NET не требуется.  
-> Для установки нужен именно **`GameHub-Setup-1.0.13.exe`** — ZIP-файлы предназначены для архива и автообновления.
+> Для установки нужен именно **`GameHub-Setup-1.0.14.exe`** — ZIP-файлы предназначены для архива и автообновления.
 
 ## 🔄 Автообновление
 
@@ -140,15 +140,14 @@ GameHub проверяет обновления при запуске и ска�
 Добавьте её вручную через `.exe` или обновите сканирование кнопкой «Добавить игры». Автопоиск проверяет популярные игровые папки, ярлыки и библиотеки поддерживаемых лаунчеров.
 </details>
 
-## 📋 Что нового в 1.0.13
+## 📋 Что нового в 1.0.14
 
-- Автоскан больше не добавляет в библиотеку Git, Cygwin, MSYS2, Python, Node.js, Java, редакторы и другие служебные программы.
-- Из уже сохранённой библиотеки такие записи удаляются автоматически.
-- Сам GameHub больше не добавляется в библиотеку как игра.
-- В библиотеку попадают только оконные приложения — консольные утилиты отсекаются.
-- Сохранены исправления 1.0.12: чёрное окно после запуска игры и плавный переход в игру.
+- Добавлена защита игровых лаунчеров: Epic Games, GOG Galaxy, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox и другие больше не закрываются перед стартом игры.
+- Steam и сам GameHub, как и раньше, защищены от очистки фоновых процессов.
+- Запуск игр из лаунчеров стал предсказуемее: меньше задержек и повторных открытий лаунчера.
+- Сохранены исправления 1.0.13: библиотека очищается от служебных программ, а GameHub не добавляет себя как игру.
 
-[Полные заметки о релизе 1.0.13](docs/releases/1.0.13.md) · [Все изменения](CHANGELOG.md)
+[Полные заметки о релизе 1.0.14](docs/releases/1.0.14.md) · [Все изменения](CHANGELOG.md)
 
 ## 💬 Контакты
 
