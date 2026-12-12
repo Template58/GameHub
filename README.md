@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe">
-    <img alt="Скачать GameHub 1.0.14" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.14&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-Setup-1.0.15.exe">
+    <img alt="Скачать GameHub 1.0.15" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.15&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
   </a>
 </p>
 
@@ -27,15 +27,15 @@
 
 ## ⬇️ Скачать
 
-**[Скачать установщик GameHub 1.0.14](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe)**  
+**[Скачать установщик GameHub 1.0.15](https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-Setup-1.0.15.exe)**  
 Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной установки .NET.
 
 | Файл | Назначение |
 | --- | --- |
-| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe) | `GameHub-Setup-1.0.14.exe` — Windows 10/11 x64 |
-| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.exe.sha256) | `GameHub-Setup-1.0.14.exe.sha256` — контрольная сумма |
-| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-Setup-1.0.14.zip) | `GameHub-Setup-1.0.14.zip` — установщик и инструкция |
-| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.14/GameHub-1.0.14.zip) | `GameHub-1.0.14.zip` — только для автообновления |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-Setup-1.0.15.exe) | `GameHub-Setup-1.0.15.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-Setup-1.0.15.exe.sha256) | `GameHub-Setup-1.0.15.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-Setup-1.0.15.zip) | `GameHub-Setup-1.0.15.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.15/GameHub-1.0.15.zip) | `GameHub-1.0.15.zip` — только для автообновления |
 
 - [История изменений и все версии](https://github.com/Template58/GameHub/releases)
 - [CHANGELOG.md](CHANGELOG.md)
@@ -45,7 +45,7 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 | Возможность | Описание |
 | --- | --- |
 | 🔎 **Поиск и фильтры** | Поиск по названию, `Ctrl+F`, фильтры по источнику и сортировка по имени, недавним запускам и времени в игре. |
-| 🕹️ **Автопоиск игр** | Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store, а также локальные игры из популярных папок и ярлыков. |
+| 🕹️ **Автопоиск игр** | Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store, а также локальные игры из явных игровых папок. |
 | ⏱️ **Игровое время** | Длительность сессий, количество запусков и дата последнего запуска прямо в карточке игры. |
 | 🖼️ **Обложки** | Аккуратные плейсхолдеры, ручная смена и сброс обложки, фоновая загрузка без блокировки интерфейса. |
 | 🎮 **Геймпад** | Навигация по библиотеке с геймпада. Во время запуска и игры управление полностью остаётся у игры. |
@@ -62,7 +62,7 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 | 🟣 **GOG** | Находит установленные игры GOG и запускает их напрямую |
 | 🔵 **Ubisoft Connect** | Автопоиск и запуск игр Ubisoft |
 | 🟩 **Xbox / Microsoft Store** | Запуск по AUMID / URI, включая игры без отдельного EXE |
-| 📁 **Локальные игры** | Сканирование папок и ярлыков, а также ручное добавление любого `.exe` |
+| 📁 **Локальные игры** | Сканирование игровых папок, а также ручное добавление любого `.exe` |
 
 ## 🖼️ Скриншоты
 
@@ -76,14 +76,14 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 
 ## 🚀 Установка
 
-1. Скачайте **`GameHub-Setup-1.0.14.exe`**.
+1. Скачайте **`GameHub-Setup-1.0.15.exe`**.
 2. Запустите файл и следуйте шагам мастера установки.
 3. После установки запустите GameHub с рабочего стола или из меню «Пуск».
 
 ![Установщик GameHub](docs/screenshots/installer-welcome.png)
 
 > Права администратора не нужны. Установщик self-contained: отдельно ставить .NET не требуется.  
-> Для установки нужен именно **`GameHub-Setup-1.0.14.exe`** — ZIP-файлы предназначены для архива и автообновления.
+> Для установки нужен именно **`GameHub-Setup-1.0.15.exe`** — ZIP-файлы предназначены для архива и автообновления.
 
 ## 🔄 Автообновление
 
@@ -137,17 +137,18 @@ GameHub проверяет обновления при запуске и ска�
 <details>
 <summary><strong>Игра не нашлась автоматически — что делать?</strong></summary>
 
-Добавьте её вручную через `.exe` или обновите сканирование кнопкой «Добавить игры». Автопоиск проверяет популярные игровые папки, ярлыки и библиотеки поддерживаемых лаунчеров.
+Добавьте её вручную через `.exe` или обновите сканирование кнопкой «Добавить игры». Автопоиск проверяет явные игровые папки и библиотеки поддерживаемых лаунчеров.
 </details>
 
-## 📋 Что нового в 1.0.14
+## 📋 Что нового в 1.0.15
 
-- Добавлена защита игровых лаунчеров: Epic Games, GOG Galaxy, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox и другие больше не закрываются перед стартом игры.
-- Steam и сам GameHub, как и раньше, защищены от очистки фоновых процессов.
-- Запуск игр из лаунчеров стал предсказуемее: меньше задержек и повторных открытий лаунчера.
-- Сохранены исправления 1.0.13: библиотека очищается от служебных программ, а GameHub не добавляет себя как игру.
+- Автоскан больше не берёт игры из реестра Uninstall и ярлыков: остаются только Steam, Epic Games, GOG, Ubisoft, Xbox и явные игровые папки.
+- Для локальной игры выбирается один основной exe; launcher, updater, prelauncher и crash handler исключаются.
+- `Program Files`, `ProgramData`, `AppData`, рабочий стол и меню «Пуск» принимаются только из доверенного игрового корня или одобренного пути.
+- Одноразовая миграция очищает старые DIRECT-записи с резервной копией. Настоящие игры вне игровых папок можно сохранить в окне проверки.
+- Из Steam-библиотеки убраны служебные записи: Steamworks Common Redistributables, Steam Linux Runtime, Proton, SteamVR и подобные.
 
-[Полные заметки о релизе 1.0.14](docs/releases/1.0.14.md) · [Все изменения](CHANGELOG.md)
+[Полные заметки о релизе 1.0.15](docs/releases/1.0.15.md) · [Все изменения](CHANGELOG.md)
 
 ## 💬 Контакты
 
