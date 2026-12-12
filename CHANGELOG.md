@@ -4,6 +4,21 @@
 
 Формат вдохновлён [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/), версии следуют [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [1.0.14] — 2026-12-12
+
+### Исправлено
+
+- Перед запуском игры больше не закрываются игровые лаунчеры: Epic Games, GOG Galaxy, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox, Amazon Games, Bethesda и itch.
+- Steam и сам GameHub, как и раньше, защищены от очистки фоновых процессов.
+
+### Изменено
+
+- Меньше задержек и повторных открытий лаунчера при запуске игр из Epic Games и Ubisoft Connect.
+- Окно лаунчера реже перехватывает фокус у запускаемой игры.
+- Сохранены исправления 1.0.13 по очистке библиотеки от служебных программ.
+
+[Заметки о релизе](docs/releases/1.0.14.md) · [Скачать](https://github.com/Template58/GameHub/releases/tag/v1.0.14)
+
 ## [1.0.13] — 2026-12-12
 
 ### Исправлено
