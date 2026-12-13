@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-Setup-1.0.17.exe">
-    <img alt="Скачать GameHub 1.0.17" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.17&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-Setup-1.0.18.exe">
+    <img alt="Скачать GameHub 1.0.18" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.18&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
   </a>
 </p>
 
@@ -27,15 +27,15 @@
 
 ## ⬇️ Скачать
 
-**[Скачать установщик GameHub 1.0.17](https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-Setup-1.0.17.exe)**  
+**[Скачать установщик GameHub 1.0.18](https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-Setup-1.0.18.exe)**  
 Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной установки .NET.
 
 | Файл | Назначение |
 | --- | --- |
-| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-Setup-1.0.17.exe) | `GameHub-Setup-1.0.17.exe` — Windows 10/11 x64 |
-| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-Setup-1.0.17.exe.sha256) | `GameHub-Setup-1.0.17.exe.sha256` — контрольная сумма |
-| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-Setup-1.0.17.zip) | `GameHub-Setup-1.0.17.zip` — установщик и инструкция |
-| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.17/GameHub-1.0.17.zip) | `GameHub-1.0.17.zip` — только для автообновления |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-Setup-1.0.18.exe) | `GameHub-Setup-1.0.18.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-Setup-1.0.18.exe.sha256) | `GameHub-Setup-1.0.18.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-Setup-1.0.18.zip) | `GameHub-Setup-1.0.18.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.18/GameHub-1.0.18.zip) | `GameHub-1.0.18.zip` — только для автообновления |
 
 - [История изменений и все версии](https://github.com/Template58/GameHub/releases)
 - [CHANGELOG.md](CHANGELOG.md)
@@ -76,14 +76,14 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 
 ## 🚀 Установка
 
-1. Скачайте **`GameHub-Setup-1.0.17.exe`**.
+1. Скачайте **`GameHub-Setup-1.0.18.exe`**.
 2. Запустите файл и следуйте шагам мастера установки.
 3. После установки запустите GameHub с рабочего стола или из меню «Пуск».
 
 ![Установщик GameHub](docs/screenshots/installer-welcome.png)
 
 > Права администратора не нужны. Установщик self-contained: отдельно ставить .NET не требуется.  
-> Для установки нужен именно **`GameHub-Setup-1.0.17.exe`** — ZIP-файлы предназначены для архива и автообновления.
+> Для установки нужен именно **`GameHub-Setup-1.0.18.exe`** — ZIP-файлы предназначены для архива и автообновления.
 
 ## 🔄 Автообновление
 
@@ -140,8 +140,10 @@ GameHub проверяет обновления при запуске и ска�
 Добавьте её вручную через `.exe` или обновите сканирование кнопкой «Добавить игры». Автопоиск проверяет явные игровые папки и библиотеки поддерживаемых лаунчеров.
 </details>
 
-## 📋 Что нового в 1.0.17
+## 📋 Что нового в 1.0.18
 
+- Обложки теперь находятся для новых игр с версией или сборкой в названии папки, а также для игр с подзаголовком или изданием.
+- Переключение игр стрелками и геймпадом идёт строго по видимому порядку плиток — без перескоков после добавления игры.
 - Новые игры, найденные автосканом, больше не попадают в библиотеку автоматически: GameHub показывает окно проверки с чекбоксами.
 - По умолчанию все кандидаты выключены. Отметьте нужные и нажмите «Добавить выбранные».
 - Отмеченные пути сохраняются как одобренные, неотмеченные — как игнорируемые и больше не предлагаются.
@@ -149,7 +151,7 @@ GameHub проверяет обновления при запуске и ска�
 - Пропущенная игра запоминается точным путём к exe и не скрывает другие игры из той же папки.
 - Сохранены исправления 1.0.15: только Steam, Epic Games, GOG, Ubisoft, Xbox и явные игровые папки, один основной exe, защита системных папок, дедупликация и чистая Steam-библиотека.
 
-[Полные заметки о релизе 1.0.17](docs/releases/1.0.17.md) · [Все изменения](CHANGELOG.md)
+[Полные заметки о релизе 1.0.18](docs/releases/1.0.18.md) · [Все изменения](CHANGELOG.md)
 
 ## 💬 Контакты
 
