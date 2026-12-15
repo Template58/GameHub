@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-Setup-1.0.20.exe">
-    <img alt="Скачать GameHub 1.0.20" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.0.20&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-Setup-1.1.0.exe">
+    <img alt="Скачать GameHub 1.1.0" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.1.0&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
   </a>
 </p>
 
@@ -32,17 +32,17 @@
 
 ## ⬇️ Скачать
 
-**[Скачать установщик GameHub 1.0.20](https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-Setup-1.0.20.exe)**  
-Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной установки .NET
+**[Скачать установщик GameHub 1.1.0](https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-Setup-1.1.0.exe)**  
+Windows 10/11 · 64-bit · 123,2 МБ · не требует отдельной установки .NET
 
 | Файл | Назначение |
 | --- | --- |
-| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-Setup-1.0.20.exe) | `GameHub-Setup-1.0.20.exe` — Windows 10/11 x64 |
-| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-Setup-1.0.20.exe.sha256) | `GameHub-Setup-1.0.20.exe.sha256` — контрольная сумма |
-| [Архив](https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-Setup-1.0.20.zip) | `GameHub-Setup-1.0.20.zip` — установщик и инструкция |
-| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.0.20/GameHub-1.0.20.zip) | `GameHub-1.0.20.zip` — только для автообновления |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-Setup-1.1.0.exe) | `GameHub-Setup-1.1.0.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-Setup-1.1.0.exe.sha256) | `GameHub-Setup-1.1.0.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-Setup-1.1.0.zip) | `GameHub-Setup-1.1.0.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.1.0/GameHub-1.1.0.zip) | `GameHub-1.1.0.zip` — только для автообновления |
 
-> Для установки нужен именно **`GameHub-Setup-1.0.20.exe`**. ZIP-файлы не нужно запускать или распаковывать вручную.
+> Для установки нужен именно **`GameHub-Setup-1.1.0.exe`**. ZIP-файлы не нужно запускать или распаковывать вручную.
 
 ## ✨ Главное
 
@@ -103,7 +103,7 @@ Windows 10/11 · 64-bit · 118,2 МБ · не требует отдельной 
 
 ## 🚀 Установка
 
-1. Скачайте **`GameHub-Setup-1.0.20.exe`**.
+1. Скачайте **`GameHub-Setup-1.1.0.exe`**.
 2. Запустите файл и следуйте шагам мастера установки.
 3. После установки запустите GameHub с рабочего стола или из меню «Пуск».
 
@@ -120,7 +120,8 @@ GameHub проверяет обновления при запуске и ска�
 ## 🧩 Технологии
 
 - **WPF** и **C#** на платформе **.NET 10** для Windows.
-- Self-contained сборка `win-x64` — без внешних зависимостей и установки runtime.
+- Self-contained сборка `win-x64` с **ReadyToRun** — без внешних зависимостей и установки runtime.
+- Поддержка **HiDPI** (`PerMonitorV2`), длинных путей и тёмного оформления окна Windows 11.
 - Локальная библиотека в JSON с атомарным сохранением и резервной копией.
 - Подписанный манифест обновлений **ECDSA P-256**.
 - Обезличенный локальный журнал ошибок с ротацией за 7 дней.
@@ -181,13 +182,16 @@ GameHub проверяет обновления при запуске и ска�
 Через «Параметры → Приложения → GameHub» или командой `GameHub.exe --uninstall`. Библиотека и настройки при удалении приложения остаются в `%LOCALAPPDATA%\GameHub`.
 </details>
 
-## 📋 Что нового в 1.0.20
+## 📋 Что нового в 1.1.0
 
-- **MSI Afterburner** и **RivaTuner Statistics Server** больше не закрываются при запуске игры — мониторинг и оверлей продолжают работать.
-- Остальные фоновые программы по-прежнему закрываются перед запуском, чтобы освободить ресурсы.
-- Сохранены возможности 1.0.19: настройки, управление путями сканирования и анонимный журнал ошибок.
+- ⚡ **Скорость:** быстрее запуск и заставка, кэш декодированных обложек, отложенный поиск и фоновая запись библиотеки, параллельное сканирование Steam, локальных папок и лаунчеров.
+- 🎨 **Новый облик:** векторные иконки, плавные анимации hero-экрана (кроссфейд и лёгкий Ken Burns), лёгкие плитки со свечением и кольцом выбора, тёмная тонкая полоса прокрутки, выразительный фокус для клавиатуры и геймпада.
+- 🚀 **Экран запуска:** перенесён в отдельный XAML-шаблон с теми же частицами, орбитами, обложкой и прогресс-баром; очистка фоновых процессов идёт параллельно анимации.
+- 🖼️ **Обложки после сканирования:** библиотека и игры появляются сразу, а AppId и обложки догружаются в фоне и сами обновляют плитки и hero-экран.
+- 🪟 **Окно и HiDPI:** тёмная системная рамка и скруглённые углы в Windows 11, поддержка PerMonitorV2 и длинных путей, приложение всегда открывается развёрнутым на весь экран (в рабочую область, не перекрывая панель задач).
+- ⚙️ **Сборка:** ReadyToRun для более быстрого старта опубликованной версии.
 
-[Полные заметки о релизе 1.0.20](docs/releases/1.0.20.md) · [Все изменения](CHANGELOG.md)
+[Полные заметки о релизе 1.1.0](docs/releases/1.1.0.md) · [Все изменения](CHANGELOG.md)
 
 ## 💬 Контакты
 
