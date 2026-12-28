@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>Все игры в одном месте</strong><br>
-  Игровая библиотека и лаунчер для Windows: Steam · Epic Games · GOG · Ubisoft Connect · Xbox / Microsoft Store
+  Игровая библиотека и лаунчер для Windows: Steam · Epic Games · GOG · Ubisoft Connect · Xbox / Microsoft Store · EA app · Battle.net
 </p>
 
 <p align="center">
-  <a href="https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-Setup-1.2.0.exe">
-    <img alt="Скачать GameHub 1.2.0" src="https://img.shields.io/static/v1?label=%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC&message=GAMEHUB%201.2.0&color=2ea043&style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-Setup-1.3.0.exe">
+    <img alt="Скачать GameHub 1.3.0" src="https://img.shields.io/badge/%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC-GAMEHUB%201.3.0-2ea043?style=for-the-badge&logo=windows&logoColor=white">
   </a>
 </p>
 
@@ -28,27 +28,27 @@
 
 ---
 
-**GameHub** собирает установленные игры из Steam, Epic Games, GOG, Ubisoft Connect и Xbox / Microsoft Store в одной аккуратной библиотеке. Обложки, игровое время, поиск, запуск в один клик и управление с клавиатуры или геймпада — без переключения между лаунчерами.
+**GameHub** собирает установленные игры из Steam, Epic Games, GOG, Ubisoft Connect, Xbox / Microsoft Store, EA app, Battle.net и локальных папок в одной аккуратной библиотеке. Обложки, игровое время, поиск, запуск в один клик и управление с клавиатуры или геймпада — без переключения между лаунчерами.
 
 ## ⬇️ Скачать
 
-**[Скачать установщик GameHub 1.2.0](https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-Setup-1.2.0.exe)**  
+**[Скачать установщик GameHub 1.3.0](https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-Setup-1.3.0.exe)**  
 Windows 10/11 · 64-bit · 123,2 МБ · не требует отдельной установки .NET
 
 | Файл | Назначение |
 | --- | --- |
-| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-Setup-1.2.0.exe) | `GameHub-Setup-1.2.0.exe` — Windows 10/11 x64 |
-| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-Setup-1.2.0.exe.sha256) | `GameHub-Setup-1.2.0.exe.sha256` — контрольная сумма |
-| [Архив](https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-Setup-1.2.0.zip) | `GameHub-Setup-1.2.0.zip` — установщик и инструкция |
-| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.2.0/GameHub-1.2.0.zip) | `GameHub-1.2.0.zip` — только для автообновления |
+| [Установщик](https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-Setup-1.3.0.exe) | `GameHub-Setup-1.3.0.exe` — Windows 10/11 x64 |
+| [SHA-256](https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-Setup-1.3.0.exe.sha256) | `GameHub-Setup-1.3.0.exe.sha256` — контрольная сумма |
+| [Архив](https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-Setup-1.3.0.zip) | `GameHub-Setup-1.3.0.zip` — установщик и инструкция |
+| [Пакет обновления](https://github.com/Template58/GameHub/releases/download/v1.3.0/GameHub-1.3.0.zip) | `GameHub-1.3.0.zip` — только для автообновления |
 
-> Для установки нужен именно **`GameHub-Setup-1.2.0.exe`**. ZIP-файлы не нужно запускать или распаковывать вручную.
+> Для установки нужен именно **`GameHub-Setup-1.3.0.exe`**. ZIP-файлы не нужно запускать или распаковывать вручную.
 
 ## ✨ Главное
 
 | | Возможность | Что это даёт |
 | --- | --- | --- |
-| 🎮 | **Одна библиотека** | Steam, Epic Games, GOG, Ubisoft Connect, Xbox / Microsoft Store и локальные игры — в одном окне. |
+| 🎮 | **Одна библиотека** | Steam, Epic Games, GOG, Ubisoft Connect, Xbox / Microsoft Store, EA app, Battle.net и локальные игры — в одном окне. |
 | 🚀 | **Запуск в один клик** | Плавный экран запуска с обложкой и прогрессом. Фоновые программы закрываются, а выбранные — остаются. |
 | 🖼️ | **Обложки и фон** | Понятные плейсхолдеры, автоматическая загрузка обложек и подбор фона под игру. |
 | ⏱️ | **Игровое время** | Длительность сессий, количество запусков и дата последней игры прямо в карточке. |
@@ -100,11 +100,13 @@ Windows 10/11 · 64-bit · 123,2 МБ · не требует отдельной 
 | 🟣 **GOG** | Находит установленные игры GOG и запускает их напрямую. |
 | 🔵 **Ubisoft Connect** | Автопоиск и запуск игр Ubisoft. |
 | 🟩 **Xbox / Microsoft Store** | Запуск по AUMID / URI, включая игры без отдельного EXE. |
+| 🔴 **EA app** | Находит установленные игры EA app и запускает их в один клик. |
+| 🔷 **Battle.net** | Находит установленные игры Blizzard; запуск через лаунчер (WoW, Diablo, StarCraft II и другие). |
 | 📁 **Локальные игры** | Сканирование игровых папок и ручное добавление любого `.exe`. |
 
 ## 🚀 Установка
 
-1. Скачайте **`GameHub-Setup-1.2.0.exe`**.
+1. Скачайте **`GameHub-Setup-1.3.0.exe`**.
 2. Запустите файл и следуйте шагам мастера установки.
 3. После установки запустите GameHub с рабочего стола или из меню «Пуск» и подтвердите запрос прав администратора (UAC).
 
@@ -189,6 +191,14 @@ GameHub проверяет обновления при запуске и ска�
 Через «Параметры → Приложения → GameHub» или командой `GameHub.exe --uninstall`. Библиотека и настройки при удалении приложения остаются в `%LOCALAPPDATA%\GameHub`.
 </details>
 
+## 📋 Что нового в 1.3.0
+
+- 🎮 **EA app и Battle.net:** установленные игры этих лаунчеров автоматически находятся при сканировании и запускаются в один клик. Для Battle.net игры запускаются через лаунчер по URI (World of Warcraft, Diablo, StarCraft II и другие), остальные — напрямую. В фильтре библиотеки появились кнопки «EA» и «BATTLE.NET».
+- 💾 **Резервная копия:** в настройках появился раздел «Резервная копия» — экспорт и импорт библиотеки (с игровым временем, обложками и статистикой) и настроек одним файлом. Импорт проверяет файл и требует подтверждения.
+- 🔄 **Обновление:** версия 1.3.0 приходит автоматически при запуске GameHub; пакет обновления и манифест подписаны (ECDSA P-256).
+
+[Полные заметки о релизе 1.3.0](docs/releases/1.3.0.md) · [Все изменения](CHANGELOG.md)
+
 ## 📋 Что нового в 1.2.0
 
 - 🔑 **Лицензии со сроком действия:** генератор лицензий выпускает ключи на 30, 90, 180, 365 дней или до выбранной даты. В окне лицензии показывается срок действия, после его окончания приложение просит новый ключ. Бессрочные ключи и ранее выданные лицензии продолжают работать.
@@ -197,7 +207,7 @@ GameHub проверяет обновления при запуске и ска�
 - ⏱️ **Игровое время и интерфейс:** учитывается время игр Xbox / Microsoft Store и других запусков по URI; сортировка библиотеки и фильтр по источнику запоминаются между запусками.
 - 🐞 **Исправления:** панель задач возвращается при запуске после аварийного завершения в полноэкранном режиме; настройки сохраняются атомарно с резервной копией; ошибки обновления переведены на русский и английский языки.
 
-[Полные заметки о релизе 1.2.0](docs/releases/1.2.0.md) · [Все изменения](CHANGELOG.md)
+[Полные заметки о релизе 1.2.0](docs/releases/1.2.0.md)
 
 ## 💬 Контакты
 
